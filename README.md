@@ -23,14 +23,15 @@
 <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,linux,bash,terraform,grafana,prometheus,python,pytorch,tensorflow,blender,supabase,netlify,react,ts,figma&perline=19&theme=light" height="28" />
 
 
-<sub></sub>
+###
+This little corner is for fun & open-source projects!
 
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidella&layout=compact&card_width=270&hide_border=false&border_radius=12&border_color=789B59&bg_color=FFF0D9&title_color=496044&text_color=49382B&langs_count=5" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidella&layout=compact&card_width=270&hide_border=false&border_radius=16&border_color=8BCF9B&bg_color=DFF7E5&title_color=39734D&text_color=315C40&langs_count=5&title_align=center" />
 
 <br/>
 
-<sub>probably fixing something I broke five minutes ago 🦊</sub>
+<sub>🦊</sub>
 
 <img src="./assets/pastel-meadow.gif" width="100%" alt="Little illustrated meadow" />
 
