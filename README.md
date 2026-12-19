@@ -27,7 +27,7 @@
 This little corner is for fun & open-source projects!
 
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidella&layout=compact&card_width=270&hide_border=false&border_radius=16&border_color=8BCF9B&bg_color=DFF7E5&title_color=39734D&text_color=315C40&langs_count=5&title_align=center" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidella&layout=compact&card_width=270&hide_border=false&border_radius=16&border_color=9BEA32&bg_color=DCFF8A&title_color=C96A32&text_color=A95427&langs_count=5" />
 
 <br/>
 
