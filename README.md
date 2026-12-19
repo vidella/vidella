@@ -31,6 +31,6 @@ Does that make me an angel? („• ֊ •„)
 Open source, so grab a shovel and play 𐔌՞ ܸ.ˬ.ܸ՞𐦯 fork, remix, PR welcome!
 </p>
 
-<sub>🦊 Live like a fox. Always finds a way around the problem 🦊</sub>
+<sub>🦊 Let's live like a fox 🦊</sub>
 
 </div>
