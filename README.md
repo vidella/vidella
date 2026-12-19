@@ -28,7 +28,7 @@ Does that make me an angel? („• ֊ •„)
 
 <p align="center">
 🌱 My fun side projects live here 🌱<br/>
-All open source, so grab a shovel and play 𐔌՞ ܸ.ˬ.ܸ՞𐦯 fork, remix, PR welcome!
+Open source, so grab a shovel and play 𐔌՞ ܸ.ˬ.ܸ՞𐦯 fork, remix, PR welcome!
 </p>
 
 <sub>🦊 Live like a fox. Always finds a way around the problem 🦊</sub>
