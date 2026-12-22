@@ -10,7 +10,7 @@
 </p>
 
 <p align="right">
-  <img src="https://img.shields.io/badge/AWS-CERTIFIED-C5E8D4?style=flat-square&labelColor=252936" alt="AWS Certified" />
+  <img src="https://img.shields.io/badge/AWS-CERTIFIED-F6C58B?style=flat-square&labelColor=343A46" alt="AWS Certified" />
 </p>
 
 <p align="center">
