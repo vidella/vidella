@@ -16,7 +16,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate profile cards
+      - name: Generate animated Arirang cards
         uses: vn7n24fzkq/github-profile-summary-cards@v0.14.0
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
@@ -24,95 +24,6 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: "main"
           THEME: "arirang"
-          AUTO_PUSH: false
-
-      - name: Apply pastel palette and animation
-        shell: python
-        run: |
-          from pathlib import Path
-          import re
-
-          folder = Path("profile-summary-card-output/arirang")
-
-          files = [
-              "0-profile-details.svg",
-              "1-repos-per-language.svg",
-              "3-stats.svg",
-          ]
-
-          replacements = {
-              "#877C7B": "#C8D6E5",
-              "#D8DDE2": "#E8EAF0",
-              "#1F120F": "#252936",
-              "#481C1C": "#D8C9F0",
-              "#FFFFFF": "#E8EAF0",
-              "#721F1F": "#F2C6D2",
-          }
-
-          pastel_animation = """
-          <style>
-          @keyframes pastel-cycle {
-            0%, 100% { fill: #C5E8D4; }
-            25% { fill: #D8C9F0; }
-            50% { fill: #C8D6E5; }
-            75% { fill: #F2C6D2; }
-          }
-          .pastel-animated {
-            animation: pastel-cycle 10s ease-in-out infinite;
-          }
-          @media (prefers-reduced-motion: reduce) {
-            .pastel-animated {
-              animation: none;
-              fill: #C5E8D4;
-            }
-          }
-          </style>
-          """
-
-          for filename in files:
-              path = folder / filename
-
-              if not path.exists():
-                  raise FileNotFoundError(f"Missing generated card: {path}")
-
-              svg = path.read_text(encoding="utf-8")
-
-              for old, new in replacements.items():
-                  svg = re.sub(
-                      re.escape(old),
-                      new,
-                      svg,
-                      flags=re.IGNORECASE
-                  )
-
-              # Add a custom pastel animation to SVG chart shapes.
-              # Only chart-like shapes are targeted.
-              svg = re.sub(
-                  r'(<(?:rect|circle|path|polygon)\b[^>]*class="[^"]*)',
-                  r'\1 pastel-animated',
-                  svg
-              )
-
-              # Insert animation stylesheet inside the SVG root.
-              svg = re.sub(
-                  r'(<svg\b[^>]*>)',
-                  r'\1' + pastel_animation,
-                  svg,
-                  count=1
-              )
-
-              path.write_text(svg, encoding="utf-8")
-              print(f"Updated {filename}")
-
-      - name: Commit and push cards
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile-summary-card-output/arirang/0-profile-details.svg
-          git add profile-summary-card-output/arirang/1-repos-per-language.svg
-          git add profile-summary-card-output/arirang/3-stats.svg
-
-          git diff --cached --quiet || git commit -m "Update animated pastel profile cards"
-
-          git push
+          ANIMATION: "rgb"
+          DURATION: "10"
+          AUTO_PUSH: true
