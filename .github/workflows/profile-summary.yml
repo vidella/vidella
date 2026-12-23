@@ -19,7 +19,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate animated profile cards
+      - name: Generate animated Arirang cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
@@ -29,18 +29,4 @@ jobs:
           THEME: "arirang"
           ANIMATION: "rgb"
           DURATION: "10"
-          AUTO_PUSH: false
-
-      - name: Generate all-language card
-        env:
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 .github/scripts/generate-language-card.py
-
-      - name: Commit and push generated cards
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output/
-          git diff --cached --quiet || git commit -m "Update profile summary cards"
-          git push
+          AUTO_PUSH: true
