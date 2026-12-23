@@ -2,35 +2,28 @@ name: GitHub Profile Summary Cards
 
 on:
   schedule:
-    # Automatically regenerate every 6 hours
-    - cron: "17 */6 * * *"
-
-  # Allow manual updates from GitHub Actions
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
-  # Regenerate whenever the workflow is updated
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/profile-summary-cards.yml"
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
-    permissions:
-      contents: write
-
     steps:
-      - name: Generate GitHub Profile Summary Cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate animated Arirang cards
+        uses: vn7n24fzkq/github-profile-summary-cards@v0.14.0
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: output
-          UTC_OFFSET: 7
-          EXCLUDE: ""
+          BRANCH_NAME: "main"
+          THEME: "arirang"
+          ANIMATION: "rgb"
+          DURATION: "10"
           AUTO_PUSH: true
-```
