@@ -1,5 +1,3 @@
-
-
 <div align="center">
 
 <p align="center">
@@ -10,15 +8,9 @@
 
 <p align="center">
 
-  I build and break cloud infrastructure.<br/>
+  🌱 My fun side projects live here 🌱<br/>
 
-  Does that make me an angel? („• ֊ •„)
-
-</p>
-
-<p align="right">
-
-  <img src="https://img.shields.io/badge/AWS-CERTIFIED-F6C58B?style=flat-square&labelColor=343A46" alt="AWS Certified" />
+  Open source, so grab a shovel and play 𐔌՞ ܸ.ˬ.ܸ՞𐦯 fork, remix, PR welcome!
 
 </p>
 
@@ -45,14 +37,6 @@
   <img width="205" src="./profile-summary-card-output/arirang/3-stats.svg?v=2" alt="GitHub statistics" />
 
 <img width="205" src="./profile-summary-card-output/arirang/1-repos-per-language.svg?v=2" alt="Most used languages" />
-
-</p>
-
-<p align="center">
-
-  🌱 My fun side projects live here 🌱<br/>
-
-  Open source, so grab a shovel and play 𐔌՞ ܸ.ˬ.ܸ՞𐦯 fork, remix, PR welcome!
 
 </p>
 
