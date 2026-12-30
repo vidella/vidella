@@ -38,6 +38,8 @@
 
 <img width="205" src="./profile-summary-card-output/arirang/1-repos-per-language.svg?v=2" alt="Most used languages" />
 
+<img width="205" src="./profile-summary-card-output/arirang/2-most-commit-language.svg?v=2" alt="Top languages by commit" />
+
 </p>
 
 <sub>🦊 Let's live like a fox 🦊</sub>

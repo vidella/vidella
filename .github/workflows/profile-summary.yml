@@ -27,6 +27,7 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: "main"
           THEME: "arirang"
+          EXCLUDE: "css,html"
           ANIMATION: "rgb"
           DURATION: "10"
           AUTO_PUSH: true
